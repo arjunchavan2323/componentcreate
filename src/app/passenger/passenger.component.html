@@ -1,0 +1,314 @@
+<p>passenger works!</p>
+
+        <h1 class="bg-primary">Event binding</h1>
+           <div class="form-group">
+          <label for="username">username</label>
+          <input type="text" class="form-control" (keyup)="onkeyupvalue($event)">
+        </div>
+        <button class="btn btn-primary" [disabled]="isdisabled">username</button>
+
+        <hr>
+
+        <div class="form-group">
+            <label for="email">email</label>
+            <input type="text" class="form-control" (keyup)="onkeyupval($event)"
+            ></div>
+
+
+
+            <div class="form-group">
+                <label for="password">password</label>
+                <input type="text" class="form-control" (keyup)="onkeypassword($event)">
+            </div>
+
+
+
+            <div class="form-group">
+                <label for="conformpassword">conformpassword</label>
+                <input type="text" class="form-control" (keyup)="onconformpassword($event)">
+             </div>
+
+
+
+             <div class="form-group">
+                <label for="">user1</label>
+               
+            <input type="text" class="form-control" (keyup)="onuser1($event)">
+        </div>
+
+        <div class="form-group">
+            <label for="product">product</label>
+            <input type="text" class="form-control" (keyup)="onproduct($event)">
+        </div>
+
+
+        <div class="form-group">
+            <label for="passenger">passenger</label>
+            <input type="text" class="form-control" (keyup)="passenger($event)">
+        </div>
+
+
+        <div class="form-group">
+            <label for="">passenger1</label>
+            <input type="text" class="form-control" (keyup)="onkeypassenger1($event)">
+        </div>
+
+        <div class="form-group">
+            <label for="">product1</label>
+            <input type="text" class="form-control" (keyup)="onproduct1($event)">
+        </div>
+
+
+<div class="form-group">
+    <label for="pune">pune</label>
+    <input type="text" class="form-control" (keyup)="onpune($event)">
+</div>
+
+
+
+
+
+<div class="form-group">
+    <label for="">shivraj</label>
+    <input type="text" class="form-control" (keyup)="onshivn($event)">
+</div>
+
+
+
+<div class="form-group">
+    <label for="">shivraj</label>
+    <input type="text" class="form-control" (keyup)="pathade($event)">
+</div>
+
+
+<div class="form-group">
+    <label for="">shiva</label>
+    <input type="text" class="form-control" (keyup)="pathade1($event)">
+</div>
+
+
+<div class="form-group">
+    <label for="">Google</label>
+    <input type="text" class="form-control" (keyup)="Google($event)">
+</div>
+
+
+<div class="form-group">
+    <label for="">react</label>
+    <input type="text" class="form-control" (keyup)="react($event)">
+</div>
+
+<h2 class="bg-secondary">Two way data binding</h2>
+<div class="form-group">
+    <label for="">username</label>
+    <input type="text" class="form-control" #username>
+    <button class="bg-secondary btn-block" (click)="onusername(username)">username</button>
+</div>
+
+
+
+<div class="form-group">
+    <label for="">password</label>
+    <input type="text" class="form-control" #password>
+    <button class="bg-secondary btn-block" (click)="onpassword(password)">password</button>
+</div>
+
+
+
+<div class="form-group">
+    <label for="">conformpassword</label>
+    <input type="text" class="form-control" #conformpassword>
+    <button class="bg-danger btn-block" (click)="onconformpassword2(conformpassword)">conformpassword</button>
+
+
+</div>
+
+<div class="form-group">
+    <label for="">email1</label>
+    <input type="text" class="form-control" #email1>
+    <button class="bg-danger btn-block" (click)="onemailadd(email1)">add email</button>
+</div>
+
+
+
+
+<div class="form-group">
+    <label for="">email</label>
+    <input type="text" class="form-control" #email>
+    <button class="bg-danger btn-block" (click)="onemail2(email)">email</button>
+</div>
+
+
+
+
+
+
+<div class="form-group">
+    <label for="">age</label>
+    <input type="text" class="form-control" #age>
+    <button class="bg-danger btn-block" (click)="onage2(age)">age</button>
+</div>
+
+
+<div class="form-group">
+    <label for="">native</label>
+    <input type="text" class="form-control" #native>
+    <button class="bg-danger btn-block" (click)="onnative(native)">add native</button>
+</div>
+
+<div class="form-group">
+    <label for="">Google1</label>
+    <input type="text" class="form-control" #Google1>
+    <button class="bg-danger btn-block" (click)="onGoogle1(Google1)">add Google1</button>
+</div>
+
+
+<div class="form-group">
+    <label for="">microsoft</label>
+    <input type="text" class="form-control" #microsoft>
+    <button class="bg-danger btn-block" (click)="onmicrosoft(microsoft)">add microsoft</button>
+</div>
+
+
+
+
+<div class="form-group">
+    <label for="">jio</label>
+    <input type="text" class="form-control" #jio>
+    <button class="bg-danger btn-block" (click)="onjio(jio)">add jio</button>
+</div>
+
+
+<div class="form-group">
+    <label for="">Bsnal</label>
+    <input type="text" class="form-control" #Bsnal>
+    <button class="bg-danger btn-block" (click)="onBsnal(Bsnal)">add Bsnal</button>
+</div>
+
+
+<div class="form-group">
+    <label for="">Airtel</label>
+    <input type="text" class="form-control" #Airtel>
+    <button class="bg-danger btn-block" (click)="onAirtel(Airtel)">add Airtel</button>
+</div>
+
+
+<div class="form-group">
+    <label for="">vi</label>
+    <input type="text" class="form-control" #vi>
+    <button class="bg-danger btn-block" (click)="onvi(vi)">add vi</button>
+</div>
+
+
+<div class="form-group">
+    <label for="">Vodafone</label>
+    <input type="text" class="form-control" #Vodafone>
+    <button class="bg-danger btn-block" (click)="onVodafone(Vodafone)">add vi</button>
+</div>
+
+
+
+<div class="form-group">
+    <label for="">idea</label>
+    <input type="text" class="form-control" #idea>
+    <button class="bg-danger btn-block" (click)="onidea(idea)">add vi</button>
+</div>
+
+
+
+<h1 class="bg-danger">Data binding with @viewchild</h1>
+<div class="form-group">
+    <label for="">micro</label>
+    <input type="text" class="form-control" #micro>
+    <button class="btn btn-primary btn-block" (click)="onaddmicro()">micro</button>
+</div>
+
+<div class="form-group">
+    <label for="">tcs</label>
+    <input type="text" class="form-control" #tsc>
+    <button class="btn btn-primary btn-block" (click)="ontsc()">tsc</button>
+</div>
+
+<div class="form-group">
+    <label for="">tcs</label>
+    <input type="text" class="form-control" #tcs>
+     <button class="btn btn-primary btn-block" (click)="ontsc1()">add tcs</button>
+</div>
+
+
+
+
+<div class="form-group">
+    <label for="">sbi</label>
+    <input type="text" class="form-control" #sbi>
+     <button class="btn btn-primary btn-block" (click)="onsbi()">add sbi</button>
+</div>
+
+
+<div class="form-group">
+    <label for="">kotak</label>
+    <input type="text" class="form-control" #kotak>
+     <button class="btn btn-primary btn-block" (click)="onkotak()">add kotak</button>
+</div>
+
+
+<div class="form-group">
+    <label for="">maharastra</label>
+    <input type="text" class="form-control" #maharastra>
+     <button class="btn btn-primary btn-block" (click)="onmaharastra()">add maharastra</button>
+</div>
+
+
+<div class="form-group">
+    <label for="">Delhi</label>
+    <input type="text" class="form-control" #Delhi>
+     <button class="btn btn-primary btn-block" (click)="onDelhi()">add Delhi</button>
+</div>
+
+<div class="form-group">
+    <label for="">Punjab</label>
+    <input type="text" class="form-control" #Punjab>
+     <button class="btn btn-primary btn-block" (click)="onPunjab()">add Punjab</button>
+</div>
+
+<div class="form-group">
+    <label for="">goa</label>
+    <input type="text" class="form-control" #goa>
+     <button class="btn btn-primary btn-block" (click)="ongoa()">add goa</button>
+</div>
+
+<div class="form-group">
+    <label for="">vivo</label>
+    <input type="text" class="form-control" #vivo>
+    <button class="btn btn-primary btn-block" (click)="vivoadd()">add vivo</button>
+</div>
+
+<div class="form-group">
+    <label for="">iphone</label>
+    <input type="text" class="form-control" #iphone>
+    <button class="btn btn-primary btn-block" (click)="oniphone()">iphone</button>
+</div>
+
+<div class="form-group">
+    <label for="">dell</label>
+    <input type="text" class="form-control" #dell>
+    <button class="btn btn-primary btn-block" (click)="ondell()">add Dell</button>
+</div>
+
+<div class="form-group">
+    <label for="">hp</label>
+    <input type="text" class="form-control" #hp>
+    <button class="btn btn-primary btn-block" (click)="onhp()">add hp</button>
+</div>
+
+<div class="form-group">
+    <label for="">icic</label>
+    <input type="text" class="form-control" #icic>
+    <button class="btn btn-primary btn-block" (click)="onicic()">add icic</button>
+</div>
+
+<div class="form-group">
+    <label for="">axis</label>
+    <input type="text" class="form-control" #axis>
+    <button class="btn btn-primary btn-block" (click)="onaxis()">add axis</button>
+</div>
